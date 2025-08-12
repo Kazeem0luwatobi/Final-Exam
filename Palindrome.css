@@ -1,0 +1,47 @@
+/* Body styling with background color and font */
+body {
+    background-color: lavender;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+/* Navigation links */
+nav a {
+    margin: 0 10px;
+    color: darkblue;
+    text-decoration: none;
+}
+/* Image styling */
+#funImage {
+    margin-top: 20px;
+    width: 300px;
+}
+/* Output box styling */
+#output {
+    margin-top: 20px;
+    font-size: 1.2em;
+    color: darkgreen;
+    font-weight: bold;
+}
+/* Footer styling */
+footer {
+    margin-top: 30px;
+    font-size: 0.9em;
+}
+/* Navigation Bar */
+nav {
+    background-color: #3b3b98;
+    padding: 10px 0;
+}
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+nav a:hover {
+    background-color: white;
+    color: #3b3b98;
+}

@@ -1,0 +1,56 @@
+<!-- Oluwatobiloba Kazeem, CSC102 Validation Page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Input Validation</title>
+    <link rel="stylesheet" href="Palindrome.css">
+    <script>
+        function validateForm() {
+            const name = document.getElementById("name").value.trim();
+            const age = document.getElementById("age").value.trim();
+            const output = document.getElementById("output");
+            if (name === "" || age === "") {
+                output.innerHTML = "❌ Please fill out all fields.";
+            } else if (isNaN(age) || age <= 0) {
+                output.innerHTML = "⚠️ Age must be a positive number.";
+            } else if (age < 17) {
+                output.innerHTML = `⛔ Sorry, ${name}. You are NOT eligible to vote.`;
+            } else {
+                output.innerHTML = `✅ Hello, ${name}! You are eligible to vote!`;
+            }
+            return false; // Prevent page reload
+        }
+    </script>
+</head>
+<body>
+    <h1>User Input & Validation</h1>
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="Boards.html">Boards</a>
+        <a href="Meme.html">Meme</a>
+        <a href="Game.html">Game</a>
+        <a href="Palindrome.html">Palindrome Checker</a>
+        <a href="Validation.html">User Input / Validation</a>
+        <a href="Table.html">Table</a>
+    </nav>
+    <!-- Input Form -->
+    <section>
+        <form onsubmit="return validateForm()">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"><br><br>
+            <label for="age">Age:</label><br>
+            <input type="text" id="age" name="age"><br><br>
+            <input type="submit" value="Submit">
+        </form>
+        <!-- Output Box -->
+        <div id="output"></div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <p>Oluwatobiloba M. Kazeem | CSC102 Project | University of Advancing Technology</p>
+    </footer>
+</body>
+</html>
